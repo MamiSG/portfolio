@@ -3,77 +3,157 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Qual a Boa? - Encontre o lugar perfeito</title>
+    <title>Qual a Boa? · Liz Brito</title>
+    <meta name="description" content="Qual a Boa?: app para encontrar bares, eventos e promoções perto de você. Projeto da faculdade com pesquisa, protótipo no Figma, API em Flask e front-end em React.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=3">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800;900&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=4">
     <link rel="stylesheet" href="../scripts/language-switcher.css?v=4">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <script src="../scripts/translations.js?v=3"></script>
+    <script src="../scripts/translations.js?v=4"></script>
 </head>
 <body>
+    <a href="#conteudo" class="skip-link" data-i18n="skip-link">Pular para o conteúdo</a>
     <a href="../index.html" class="back-button">
-            <svg class="back-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" /></svg>
-            <span data-i18n="back-button">Voltar</span>
-        </a>
+        <svg class="back-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" /></svg>
+        <span data-i18n="back-button">Voltar</span>
+    </a>
 
-    <div class="container">
-        <section class="logo-section">
-            <div class="logo-content fade-in-down">
-                <img src="assets/logo.png" alt="Qual a Boa Logo" data-i18n-alt="logo-alt" class="logo-image">
-            </div>
-        </section>
+    <!-- ---------- Hero ---------- -->
+    <header class="hero">
+        <img src="assets/logo.png" alt="" class="hero-logo" width="96" height="80">
+        <p class="tag reveal" data-i18n="qab-tag-hero">Projeto da faculdade · UI/UX · App mobile</p>
+        <h1 class="hero-title" aria-label="Qual a Boa?">
+            <span class="word" aria-hidden="true">QUAL</span>
+            <span class="word" aria-hidden="true">A</span>
+            <span class="word word-accent" aria-hidden="true">BOA?</span>
+        </h1>
+        <p class="hero-subtitle reveal" data-i18n="qab-subtitle">Um app que te ajuda a encontrar o lugar perfeito para seu tipo de rolê!</p>
+        <div class="hero-actions reveal">
+            <a href="https://pepper-price-dfc.notion.site/Qual-a-Boa-3cfc2d075b7e80959903e76128a7be88" class="pill pill-lime" target="_blank" rel="noopener">
+                <span data-i18n="qab-cta-notion">Ver o projeto no Notion</span> <span aria-hidden="true">→</span>
+            </a>
+            <a href="https://github.com/MamiSG/qual-a-boa" class="pill pill-ghost" target="_blank" rel="noopener">
+                <span data-i18n="qab-cta-github">Código no GitHub</span> <span aria-hidden="true">→</span>
+            </a>
+        </div>
+        <img src="assets/principal.webp" alt="Telas do app: lista de lugares com avaliações, busca com mapa e filtros como Hoje e Aberto agora." data-i18n-alt="phones-alt" class="hero-phones reveal" width="1600" height="924">
+    </header>
 
-        <section class="hero-section">
-            <div class="hero-content">
-                <h1 class="hero-title fade-in-up" data-i18n="qab-title">QUAL A BOA?</h1>
-                <div class="phones-container fade-in-up animation-delay-2">
-                    <img src="assets/principal.webp" alt="App preview" data-i18n-alt="phones-alt" class="phones-image bounce-subtle">
-                </div>
-                 <p class="hero-subtitle fade-in-up animation-delay-1" data-i18n="qab-subtitle">Um app que te ajuda a encontrar o lugar perfeito para seu tipo de rolê!</p>
-            </div>
-        </section>
-
-        <section class="tools-section">
-            <h2 class="section-title fade-in-up" data-i18n="tools-title">Ferramentas que funcionam!</h2>
-            <div class="tools-content">
-                <div class="tools-image-wrapper fade-in-left">
-                    <img src="assets/cupons.webp" alt="Cupons e ferramentas" data-i18n-alt="cupons-alt" class="tools-image">
-                </div>
-                <div class="tools-text fade-in-right">
-                    <p data-i18n="tools-text">Feito para pessoas que buscam conhecer um lugar novo, estabelecimentos que buscam atrair mais clientes e eventos que querem fácil divulgação.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="benefits-section">
-            <h2 class="benefits-title fade-in-up" data-i18n="benefits-title">Em boas mãos!</h2>
-            <div class="benefits-content">
-                <div class="benefit-card left-card fade-in-right">
-                    <h3 data-i18n="benefits-card-1">Aumente seus lucros com o qual a boa!</h3>
-                </div>
-                <div class="benefits-image-wrapper fade-in-left">
-                    <img src="assets/perfil.webp" alt="App em mãos" data-i18n-alt="perfil-alt" class="benefits-image scale-up">
-                </div>
-                <div class="benefit-card right-card fade-in-right animation-delay-1">
-                    <h3 data-i18n="benefits-card-2">Encontre seu rolê perfeito com o qual a boa!</h3>
-                </div>
-            </div>
-        </section>
+    <!-- ---------- Faixa animada ---------- -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+            <span data-i18n="qab-marquee">bares ✦ baladas ✦ eventos ✦ cardápios ✦ promoções ✦ cupons ✦ favoritos ✦</span>
+            <span data-i18n="qab-marquee">bares ✦ baladas ✦ eventos ✦ cardápios ✦ promoções ✦ cupons ✦ favoritos ✦</span>
+        </div>
     </div>
 
+    <main id="conteudo">
+        <!-- ---------- Para quem ---------- -->
+        <section class="section">
+            <p class="eyebrow reveal" data-i18n="qab-who-eyebrow">Para quem é</p>
+            <h2 class="section-title reveal" data-i18n="qab-who-title">Um app, três lados do rolê</h2>
+            <div class="cards">
+                <article class="card reveal">
+                    <span class="card-num">01 / 03</span>
+                    <h3 data-i18n="qab-who1-title">Quem sai</h3>
+                    <p data-i18n="qab-who1-text">Descobre lugares novos, vê cardápio e preços antes de sair e se planeja melhor para o evento.</p>
+                </article>
+                <article class="card reveal">
+                    <span class="card-num">02 / 03</span>
+                    <h3 data-i18n="qab-who2-title">Bares e estabelecimentos</h3>
+                    <p data-i18n="qab-who2-text">Ganham um canal barato para divulgar produtos e promoções e atrair mais clientes.</p>
+                </article>
+                <article class="card reveal">
+                    <span class="card-num">03 / 03</span>
+                    <h3 data-i18n="qab-who3-title">Organizadores de eventos</h3>
+                    <p data-i18n="qab-who3-text">Divulgam o evento com facilidade e melhoram a experiência de consumo do público.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ---------- Funcionalidades ---------- -->
+        <section class="section section-split">
+            <div class="split-media reveal">
+                <img src="assets/cupons.webp" alt="Telas de cupons: um cupom de desconto com QR code e a lista de cupons disponíveis." data-i18n-alt="cupons-alt" width="1600" height="1653" loading="lazy">
+            </div>
+            <div class="split-text">
+                <p class="eyebrow reveal" data-i18n="qab-feat-eyebrow">O que dá pra fazer</p>
+                <h2 class="section-title reveal" data-i18n="tools-title">Ferramentas que funcionam!</h2>
+                <ul class="feature-list">
+                    <li class="reveal"><strong data-i18n="qab-f1-title">Busca com mapa</strong><span data-i18n="qab-f1-text">Filtros como "Hoje" e "Aberto agora" para achar o rolê certo na hora.</span></li>
+                    <li class="reveal"><strong data-i18n="qab-f2-title">Cupons com QR code</strong><span data-i18n="qab-f2-text">Descontos que o estabelecimento cria e o cliente mostra no caixa.</span></li>
+                    <li class="reveal"><strong data-i18n="qab-f3-title">Cardápios e preços</strong><span data-i18n="qab-f3-text">Tudo visível antes de sair de casa, sem surpresa na conta.</span></li>
+                    <li class="reveal"><strong data-i18n="qab-f4-title">Favoritos e perfil</strong><span data-i18n="qab-f4-text">Check-ins, avaliações e lugares salvos num só lugar.</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ---------- Benefícios ---------- -->
+        <section class="section section-benefits">
+            <h2 class="section-title reveal" data-i18n="benefits-title">Em boas mãos!</h2>
+            <div class="benefits">
+                <p class="bubble bubble-left reveal" data-i18n="benefits-card-1">Aumente seus lucros com o qual a boa!</p>
+                <img src="assets/perfil.webp" alt="Mão segurando o celular com a tela de perfil do app." data-i18n-alt="perfil-alt" class="benefits-img reveal" width="1600" height="1499" loading="lazy">
+                <p class="bubble bubble-right reveal" data-i18n="benefits-card-2">Encontre seu rolê perfeito com o qual a boa!</p>
+            </div>
+        </section>
+
+        <!-- ---------- Processo ---------- -->
+        <section class="section">
+            <p class="eyebrow reveal" data-i18n="qab-process-eyebrow">Como foi feito</p>
+            <h2 class="section-title reveal" data-i18n="qab-process-title">Da dúvida ao protótipo</h2>
+            <ol class="steps">
+                <li class="reveal"><span class="step-num">01</span><div><h3 data-i18n="qab-s1-title">Pesquisa</h3><p data-i18n="qab-s1-text">Matriz CSD para separar certezas, suposições e dúvidas sobre o público.</p></div></li>
+                <li class="reveal"><span class="step-num">02</span><div><h3 data-i18n="qab-s2-title">Validação com bot</h3><p data-i18n="qab-s2-text">Um bot de WhatsApp para testar o interesse do público antes de investir no app.</p></div></li>
+                <li class="reveal"><span class="step-num">03</span><div><h3 data-i18n="qab-s3-title">Requisitos e escopo</h3><p data-i18n="qab-s3-text">Requisitos, EAP e diagrama de casos de uso para organizar o projeto.</p></div></li>
+                <li class="reveal"><span class="step-num">04</span><div><h3 data-i18n="qab-s4-title">Design</h3><p data-i18n="qab-s4-text">Protótipo das telas no Figma, com a identidade roxa do app.</p></div></li>
+                <li class="reveal"><span class="step-num">05</span><div><h3 data-i18n="qab-s5-title">Desenvolvimento</h3><p data-i18n="qab-s5-text">API em Python com Flask e front-end em React com TypeScript, em equipe, com Scrum e Kanban.</p></div></li>
+            </ol>
+        </section>
+
+        <!-- ---------- CTA final ---------- -->
+        <section class="final">
+            <h2 class="final-title reveal" data-i18n="qab-final-title">Bora ver mais?</h2>
+            <div class="hero-actions reveal">
+                <a href="https://pepper-price-dfc.notion.site/Qual-a-Boa-3cfc2d075b7e80959903e76128a7be88" class="pill pill-lime" target="_blank" rel="noopener">
+                    <span data-i18n="qab-cta-notion">Ver o projeto no Notion</span> <span aria-hidden="true">→</span>
+                </a>
+                <a href="https://github.com/MamiSG/qual-a-boa" class="pill pill-ghost" target="_blank" rel="noopener">
+                    <span data-i18n="qab-cta-github">Código no GitHub</span> <span aria-hidden="true">→</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
     <script>
+        // Revela os elementos conforme a rolagem (respeita "reduzir movimento")
+        (function () {
+            const items = document.querySelectorAll('.reveal');
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (reduce || !('IntersectionObserver' in window)) {
+                items.forEach(el => el.classList.add('is-visible'));
+                return;
+            }
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+            items.forEach(el => io.observe(el));
+        })();
+
+        // Transição suave só entre páginas do portfólio
         document.querySelectorAll('a').forEach(link => {
-            if (link.hostname === window.location.hostname) {
+            const href = link.getAttribute('href') || '';
+            if (link.hostname === window.location.hostname && link.target !== '_blank' && !href.startsWith('#')) {
                 link.addEventListener('click', function (e) {
                     e.preventDefault();
-                    const href = this.href;
-                    document.body.classList.add("fade-out");
-                    setTimeout(() => {
-                        window.location.href = href;
-                    }, 500);
+                    document.body.classList.add('fade-out');
+                    setTimeout(() => { window.location.href = this.href; }, 400);
                 });
             }
         });
