@@ -573,3 +573,29 @@ a:focus-visible {
 .marquee-track {
     animation-duration: 36s;
 }
+
+/* ---------- O problema ---------- */
+.chips-big {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+}
+
+.chips-big li {
+    padding: 0.9rem 1.4rem;
+    border-radius: 999px;
+    border: 2px solid rgba(255, 255, 255, 0.55);
+    font-size: clamp(1rem, 1.8vw, 1.25rem);
+    font-weight: 800;
+}
+
+.chips-big li:nth-child(even) {
+    background: var(--lima);
+    color: var(--tinta);
+    border-color: var(--lima);
+}
+
+.section-problem {
+    padding-bottom: 0;
+}

@@ -8,7 +8,7 @@ let getRatio = el => window.innerHeight / (window.innerHeight + el.offsetHeight)
 
 gsap.utils.toArray("section").forEach((section, i) => {
   section.bg = section.querySelector(".bg");
-  section.bg.style.backgroundImage = `url(assets/wallpaper-${i+1}.jpg)`;
+  section.bg.style.backgroundImage = `url(assets/${section.dataset.bg || `wallpaper-${i+1}.jpg`})`;
   gsap.fromTo(
     section.bg,
     {

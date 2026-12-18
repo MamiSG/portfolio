@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Qual a Boa? · Liz Brito</title>
-    <meta name="description" content="Qual a Boa?: app para encontrar bares, eventos e promoções perto de você. Projeto da faculdade com pesquisa, protótipo no Figma, API em Flask e front-end em React.">
+    <meta name="description" content="Qual a Boa?: app para encontrar bares, eventos e promoções perto de você. Projeto em equipe da Unicesumar com pesquisa de mercado, Matriz CSD, bot no WhatsApp e protótipo no Figma.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800;900&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=7">
+    <link rel="stylesheet" href="styles.css?v=8">
     <link rel="stylesheet" href="../scripts/language-switcher.css?v=4">
-    <script src="../scripts/translations.js?v=5"></script>
+    <script src="../scripts/translations.js?v=6"></script>
 </head>
 <body>
     <a href="#conteudo" class="skip-link" data-i18n="skip-link">Pular para o conteúdo</a>
@@ -22,7 +22,7 @@
     <!-- ---------- Hero ---------- -->
     <header class="hero">
         <img src="assets/logo.png" alt="" class="hero-logo" width="96" height="80">
-        <p class="tag reveal" data-i18n="qab-tag-hero">Projeto da faculdade · UI/UX · App mobile</p>
+        <p class="tag reveal" data-i18n="qab-tag-hero">Projeto em equipe · Unicesumar 2025 · UI/UX</p>
         <h1 class="hero-title" aria-label="Qual a Boa?">
             <span class="word" aria-hidden="true">QUAL</span>
             <span class="word" aria-hidden="true">A</span>
@@ -33,8 +33,8 @@
             <a href="https://pepper-price-dfc.notion.site/Qual-a-Boa-3cfc2d075b7e80959903e76128a7be88" class="pill pill-lime" target="_blank" rel="noopener">
                 <span data-i18n="qab-cta-notion">Ver o projeto no Notion</span> <span aria-hidden="true">→</span>
             </a>
-            <a href="https://github.com/MamiSG/qual-a-boa" class="pill pill-ghost" target="_blank" rel="noopener">
-                <span data-i18n="qab-cta-github">Código no GitHub</span> <span aria-hidden="true">→</span>
+            <a href="#telas" class="pill pill-ghost">
+                <span data-i18n="qab-cta-screens">Ver as telas</span> <span aria-hidden="true">↓</span>
             </a>
         </div>
         <img src="assets/principal.webp" alt="Telas do app: lista de lugares com avaliações, busca com mapa e filtros como Hoje e Aberto agora." data-i18n-alt="phones-alt" class="hero-phones reveal" width="1600" height="924">
@@ -51,6 +51,18 @@
     </div>
 
     <main id="conteudo">
+        <!-- ---------- O problema ---------- -->
+        <section class="section section-problem">
+            <p class="eyebrow reveal" data-i18n="qab-prob-eyebrow">O problema</p>
+            <h2 class="section-title reveal" data-i18n="qab-prob-title">Sair de casa sem saber o que te espera</h2>
+            <ul class="chips-big">
+                <li class="reveal" data-i18n="qab-prob1">Pouca informação sobre lugares por perto</li>
+                <li class="reveal" data-i18n="qab-prob2">Preços pouco transparentes</li>
+                <li class="reveal" data-i18n="qab-prob3">Difícil controlar os gastos</li>
+                <li class="reveal" data-i18n="qab-prob4">Bares e eventos com pouca divulgação</li>
+            </ul>
+        </section>
+
         <!-- ---------- Para quem ---------- -->
         <section class="section">
             <p class="eyebrow reveal" data-i18n="qab-who-eyebrow">Para quem é</p>
@@ -59,7 +71,7 @@
                 <article class="card reveal">
                     <span class="card-num">01 / 03</span>
                     <h3 data-i18n="qab-who1-title">Quem sai</h3>
-                    <p data-i18n="qab-who1-text">Descobre lugares novos, vê cardápio e preços antes de sair e se planeja melhor para o evento.</p>
+                    <p data-i18n="qab-who1-text">Jovens de 18 a 35 anos que querem descobrir lugares novos, ver cardápio e preços antes de sair e aproveitar promoções.</p>
                 </article>
                 <article class="card reveal">
                     <span class="card-num">02 / 03</span>
@@ -92,7 +104,7 @@
         </section>
 
         <!-- ---------- Galeria de telas (Figma) ---------- -->
-        <section class="section section-gallery">
+        <section class="section section-gallery" id="telas">
             <p class="eyebrow reveal" data-i18n="qab-gallery-eyebrow">Direto do Figma</p>
             <h2 class="section-title reveal" data-i18n="qab-gallery-title">Por dentro do app</h2>
             <p class="gallery-hint reveal" data-i18n="qab-gallery-hint">Arraste para o lado ou use as setas do teclado →</p>
@@ -151,11 +163,12 @@
             <p class="eyebrow reveal" data-i18n="qab-process-eyebrow">Como foi feito</p>
             <h2 class="section-title reveal" data-i18n="qab-process-title">Da dúvida ao protótipo</h2>
             <ol class="steps">
-                <li class="reveal"><span class="step-num">01</span><div><h3 data-i18n="qab-s1-title">Pesquisa</h3><p data-i18n="qab-s1-text">Matriz CSD para separar certezas, suposições e dúvidas sobre o público.</p></div></li>
-                <li class="reveal"><span class="step-num">02</span><div><h3 data-i18n="qab-s2-title">Validação com bot</h3><p data-i18n="qab-s2-text">Um bot de WhatsApp para testar o interesse do público antes de investir no app.</p></div></li>
-                <li class="reveal"><span class="step-num">03</span><div><h3 data-i18n="qab-s3-title">Requisitos e escopo</h3><p data-i18n="qab-s3-text">Requisitos, EAP e diagrama de casos de uso para organizar o projeto.</p></div></li>
-                <li class="reveal"><span class="step-num">04</span><div><h3 data-i18n="qab-s4-title">Design</h3><p data-i18n="qab-s4-text">Protótipo das telas no Figma, com a identidade roxa do app.</p></div></li>
-                <li class="reveal"><span class="step-num">05</span><div><h3 data-i18n="qab-s5-title">Desenvolvimento</h3><p data-i18n="qab-s5-text">API em Python com Flask e front-end em React com TypeScript, em equipe, com Scrum e Kanban.</p></div></li>
+                <li class="reveal"><span class="step-num">01</span><div><h3 data-i18n="qab-s1-title">Brainstorming</h3><p data-i18n="qab-s1-text">Muitas ideias na mesa, inclusive um app com NFC, que foi descartado, até chegar ao "Qual a Boa?".</p></div></li>
+                <li class="reveal"><span class="step-num">02</span><div><h3 data-i18n="qab-s2-title">Mercado, público e produto</h3><p data-i18n="qab-s2-text">Pelo Duplo Diamante, o foco ficou na mistura de entretenimento, gastronomia e tecnologia, para jovens de 18 a 35 anos.</p></div></li>
+                <li class="reveal"><span class="step-num">03</span><div><h3 data-i18n="qab-s3-title">Pesquisa de mercado</h3><p data-i18n="qab-s3-text">Análise de concorrentes e referências: Google Maps, pub crawls e o assistente Aarim.</p></div></li>
+                <li class="reveal"><span class="step-num">04</span><div><h3 data-i18n="qab-s4-title">Matriz CSD e EAP</h3><p data-i18n="qab-s4-text">Certezas, suposições e dúvidas organizadas pela equipe, e o projeto dividido em entregas.</p></div></li>
+                <li class="reveal"><span class="step-num">05</span><div><h3 data-i18n="qab-s5-title">MVP com bot no WhatsApp</h3><p data-i18n="qab-s5-text">Um bot para mapear o público e testar a ideia antes de investir no app.</p></div></li>
+                <li class="reveal"><span class="step-num">06</span><div><h3 data-i18n="qab-s6-title">Design e protótipo</h3><p data-i18n="qab-s6-text">Wireframes, tipografia, temas e ícones no sistema de design, e as telas do app no Figma.</p></div></li>
             </ol>
         </section>
 
@@ -166,8 +179,8 @@
                 <a href="https://pepper-price-dfc.notion.site/Qual-a-Boa-3cfc2d075b7e80959903e76128a7be88" class="pill pill-lime" target="_blank" rel="noopener">
                     <span data-i18n="qab-cta-notion">Ver o projeto no Notion</span> <span aria-hidden="true">→</span>
                 </a>
-                <a href="https://github.com/MamiSG/qual-a-boa" class="pill pill-ghost" target="_blank" rel="noopener">
-                    <span data-i18n="qab-cta-github">Código no GitHub</span> <span aria-hidden="true">→</span>
+                <a href="../paginas/mami.html#projetos" class="pill pill-ghost">
+                    <span data-i18n="qab-cta-more">Outros projetos</span> <span aria-hidden="true">→</span>
                 </a>
             </div>
         </section>
