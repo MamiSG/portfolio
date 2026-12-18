@@ -407,7 +407,7 @@ section > p {
     display: inline-block;
     margin-top: 2rem;
     padding: 12px 40px;
-    background: linear-gradient(135deg, #8B5CF6 0%, #D946EF 100%);
+    background: linear-gradient(135deg, #7C3AED 0%, #A21CAF 100%);
     color: white;
     text-decoration: none;
     border-radius: 50px;
@@ -421,7 +421,7 @@ section > p {
 .project-button:hover {
     transform: translateY(-2px);
     box-shadow: 0px 6px 25px rgba(139, 92, 246, 0.5);
-    background: linear-gradient(135deg, #D946EF 0%, #8B5CF6 100%);
+    background: linear-gradient(135deg, #A21CAF 0%, #7C3AED 100%);
 }
 
 @media (max-width: 1024px) {
@@ -804,4 +804,18 @@ section:hover > .emote {
     .text-left h1:last-child {
         margin-left: 0;
     }
+}
+
+/* Cartão de contato: fundo mais escuro para o texto branco ter contraste */
+.contact-card {
+    background: rgba(24, 10, 34, 0.55);
+}
+
+/* Quem pediu menos movimento no sistema não vê parallax nem transições */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }

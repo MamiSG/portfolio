@@ -6,7 +6,8 @@
         <link rel="icon" href="../assets/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="../assets/favicon-32.png">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-    <title>Mami</title>
+    <title>Sobre a Liz Brito (Mami)</title>
+        <meta name="description" content="Liz Brito (Mami): UI/UX, desenvolvimento e suporte de TI em Maringá - PR. Habilidades, experiência, projetos e contato.">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,12 +15,14 @@
             href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
             rel="stylesheet"
         >
-        <link rel="stylesheet" href="style.css?v=8">
-        <link rel="stylesheet" href="../scripts/language-switcher.css?v=4">
+        <link rel="stylesheet" href="style.css?v=13">
+        <link rel="stylesheet" href="../scripts/language-switcher.css?v=6">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-        <script src="../scripts/translations.js?v=7"></script>
-    </head>
+        <script src="../scripts/translations.js?v=10"></script>
+        <noscript><style>body { opacity: 1 !important; }</style></noscript>
+</head>
     <body>
+        <a href="#conteudo" class="skip-link" data-i18n="skip-link">Pular para o conteúdo</a>
 
         <nav class="sidebar" aria-label="Seções da página">
             <a href="#section1" class="nav-dot" aria-label="Início"></a>
@@ -27,17 +30,20 @@
             <a href="#section3" class="nav-dot" aria-label="Contato"></a>
         </nav>      
 
+        <nav aria-label="Navegação" data-i18n-aria="nav-aria">
         <a href="../index.html" class="back-button">
             <svg class="back-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" /></svg>
             <span data-i18n="back-button">Voltar</span>
         </a>
+        </nav>
     
+        <main id="conteudo">
         <div class="parallax-image parallax-image-01" id="section1">
             <div class="texto-aparecendo">
                 <h1 data-i18n="hello">OLÁ,</h1>
                 <h2 data-i18n="name">eu sou a Liz!</h2>
             </div>
-            <img src="assets/Liz_Art.png" alt="Imagem de Liz" class="imagem-aparecendo">
+            <img src="assets/Liz_Art.png" alt="Ilustração da Liz em estilo anime, com cabelo cacheado volumoso, piscando e fazendo um sinal com a mão" data-i18n-alt="liz-art-alt" class="imagem-aparecendo">
         </div>
     
         <section>
@@ -171,7 +177,7 @@
         <div class="parallax-image parallax-image-03" id="section3">
 
             <div class="contact-card">
-                <img src="assets/perfil.jpg" data-i18n-alt="profile-photo-alt" alt="Minha Foto" class="profile-photo">
+                <img src="assets/perfil.jpg" data-i18n-alt="profile-photo-alt" alt="Foto da Liz Brito" class="profile-photo">
                 <div class="info">
                     <h2 data-i18n="profile-name">Liz Brito</h2>
                     <p><span data-i18n="email-label">Email: </span><a href="mailto:sgmami37@gmail.com">sgmami37@gmail.com</a></p>
@@ -192,7 +198,9 @@
 
         </div>
     
-        <script>
+            </main>
+
+    <script>
             document.addEventListener("DOMContentLoaded", function () {
                 document.body.classList.add("loaded");
             });

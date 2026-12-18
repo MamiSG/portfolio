@@ -11,16 +11,19 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=8">
-    <link rel="stylesheet" href="../scripts/language-switcher.css?v=4">
-    <script src="../scripts/translations.js?v=7"></script>
+    <link rel="stylesheet" href="styles.css?v=13">
+    <link rel="stylesheet" href="../scripts/language-switcher.css?v=6">
+    <script src="../scripts/translations.js?v=10"></script>
+    <noscript><style>body { opacity: 1 !important; }</style></noscript>
 </head>
 <body>
     <a href="#conteudo" class="skip-link" data-i18n="skip-link">Pular para o conteúdo</a>
+    <nav aria-label="Navegação" data-i18n-aria="nav-aria">
     <a href="../index.html" class="back-button">
             <svg class="back-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" /></svg>
             <span data-i18n="back-button">Voltar</span>
         </a>
+    </nav>
 
     <header class="hero">
         <p class="eyebrow"><span data-i18n="uxa-eyebrow">Trabalho de Conclusão de Curso</span> <span class="eyebrow-dot">·</span> <span class="eyebrow-year">2025</span></p>
@@ -49,7 +52,7 @@
         <section class="alt">
             <h2 data-i18n="uxa-screens-title">Convencional × Acessível</h2>
             <p data-i18n="uxa-screens-text">A mesma tarefa nas duas versões: marcar três itens de uma lista. Na versão acessível, a linha inteira vira área de toque, o foco aparece em amarelo e os botões têm no mínimo 72dp.</p>
-            <div class="screens">
+            <div class="screens" tabindex="0" role="region" aria-label="Prints do app" data-i18n-aria="uxa-screens-aria">
                 <figure>
                     <img src="img/tela-inicial.webp" width="720" height="1600" loading="lazy" alt="Tela inicial do UXAcessível com botões para iniciar o teste nas interfaces convencional e acessível e configurações de tamanho do texto, alto contraste, leitura em voz, som, vibração e modo varredura." data-i18n-alt="uxa-img1-alt">
                     <figcaption data-i18n="uxa-img1-cap">Tela inicial e configurações de acessibilidade</figcaption>

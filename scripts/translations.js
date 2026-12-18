@@ -15,7 +15,7 @@ const translations = {
         "profile-name": "Liz Brito",
         "email-label": "Email: ",
         "phone-label": "Telefone: ",
-        "profile-photo-alt": "Minha Foto",
+        "profile-photo-alt": "Foto da Liz Brito",
         
         "outside-box": "Saindo da caixinha",
         "box-hint": "clique pra abrir!",
@@ -188,6 +188,13 @@ const translations = {
         "qab-role-text": "Fui responsável pelos wireframes e pela identidade visual do app: cores, tipografia, temas e ícones do sistema de design, e as telas do protótipo no Figma. Na primeira versão do projeto, também programei o front-end em React e a API em Flask.",
         "qab-role-tag3": "Identidade visual",
         "qab-role-tag4": "Sistema de design",
+        "nav-aria": "Navegação",
+        "uxa-screens-aria": "Prints do app",
+        "home-projects": "Projetos e páginas",
+        "home-mami-sr": ": sobre a Liz",
+        "home-qab-sr": ": projeto Qual a Boa?",
+        "home-uxa-sr": ": projeto do TCC",
+        "liz-art-alt": "Ilustração da Liz em estilo anime, com cabelo cacheado volumoso, piscando e fazendo um sinal com a mão",
         "home-uxa": "UXA",
     },
     en: {
@@ -206,7 +213,7 @@ const translations = {
         "profile-name": "Liz Brito",
         "email-label": "Email: ",
         "phone-label": "Phone: ",
-        "profile-photo-alt": "My Photo",
+        "profile-photo-alt": "Photo of Liz Brito",
         
         "outside-box": "Thinking outside the box",
         "box-hint": "click to open!",
@@ -379,6 +386,13 @@ const translations = {
         "qab-role-text": "I was responsible for the wireframes and the app's visual identity: colors, typography, themes and icons in the design system, and the prototype screens in Figma. In the first version of the project, I also coded the React front end and the Flask API.",
         "qab-role-tag3": "Visual identity",
         "qab-role-tag4": "Design system",
+        "nav-aria": "Navigation",
+        "uxa-screens-aria": "App screenshots",
+        "home-projects": "Projects and pages",
+        "home-mami-sr": ": about Liz",
+        "home-qab-sr": ": Qual a Boa? project",
+        "home-uxa-sr": ": thesis project",
+        "liz-art-alt": "Anime-style illustration of Liz with big curly hair, winking and making a hand sign",
         "home-uxa": "UXA",
     }
 };
@@ -395,18 +409,21 @@ class LanguageSwitcher {
     }
 
     createSwitcher() {
-        const switcher = document.createElement('div');
+        const switcher = document.createElement('aside');
         switcher.className = 'language-switcher';
+        switcher.setAttribute('aria-label', 'Idioma / Language');
         switcher.innerHTML = `
-            <button class="lang-btn lang-pt" data-lang="pt">PT</button>
-            <button class="lang-btn lang-en" data-lang="en">EN</button>
+            <button type="button" class="lang-btn lang-pt" data-lang="pt" lang="pt-BR" aria-label="PT, Português">PT</button>
+            <button type="button" class="lang-btn lang-en" data-lang="en" lang="en" aria-label="EN, English">EN</button>
         `;
         
-        document.body.insertBefore(switcher, document.body.firstChild);
+        // Fica logo depois do link "Pular para o conteúdo", que deve ser o primeiro no Tab
+        const skip = document.querySelector('.skip-link');
+        document.body.insertBefore(switcher, skip ? skip.nextSibling : document.body.firstChild);
 
         document.querySelectorAll('.lang-btn').forEach(btn => {
             btn.addEventListener('click', (e) => {
-                this.setLanguage(e.target.dataset.lang);
+                this.setLanguage(e.currentTarget.dataset.lang);
             });
         });
     }
@@ -452,10 +469,9 @@ class LanguageSwitcher {
 
     updateActiveButton() {
         document.querySelectorAll('.lang-btn').forEach(btn => {
-            btn.classList.remove('active');
-            if (btn.dataset.lang === this.currentLanguage) {
-                btn.classList.add('active');
-            }
+            const on = btn.dataset.lang === this.currentLanguage;
+            btn.classList.toggle('active', on);
+            btn.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
     }
 }

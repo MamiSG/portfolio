@@ -473,3 +473,12 @@ blockquote cite {
         max-width: 100%;
     }
 }
+
+/* Quem pediu menos movimento no sistema não vê parallax nem transições */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
