@@ -225,3 +225,18 @@ section {
     scroll-behavior: auto !important;
   }
 }
+
+.intro-links .intro-button-ghost {
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  box-shadow: none;
+}
+
+.intro-links .intro-button-ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.file-hint {
+  font-weight: 400;
+  opacity: 0.85;
+}

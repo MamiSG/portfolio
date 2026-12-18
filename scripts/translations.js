@@ -195,6 +195,7 @@ const translations = {
         "home-qab-sr": ": projeto Qual a Boa?",
         "home-uxa-sr": ": projeto do TCC",
         "liz-art-alt": "Ilustração da Liz em estilo anime, com cabelo cacheado volumoso, piscando e fazendo um sinal com a mão",
+        "cv-download": "Baixar currículo",
         "home-uxa": "UXA",
     },
     en: {
@@ -393,6 +394,7 @@ const translations = {
         "home-qab-sr": ": Qual a Boa? project",
         "home-uxa-sr": ": thesis project",
         "liz-art-alt": "Anime-style illustration of Liz with big curly hair, winking and making a hand sign",
+        "cv-download": "Download résumé (in Portuguese)",
         "home-uxa": "UXA",
     }
 };
