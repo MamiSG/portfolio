@@ -27,8 +27,15 @@
     font-family: Poppins;
 }
 
-.lang-btn:hover {
-    background: rgba(255, 255, 255, 0.2);
+/* Opção não selecionada: visível, com contorno claro */
+.lang-btn:not(.active) {
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.14);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+}
+
+.lang-btn:not(.active):hover {
+    background: rgba(255, 255, 255, 0.28);
 }
 
 .lang-btn.active {
