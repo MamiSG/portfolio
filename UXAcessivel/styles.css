@@ -234,3 +234,155 @@ td:nth-child(2) {
         font-size: 0.92rem;
     }
 }
+
+/* ---------- Números em destaque ---------- */
+.hero-stats {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.hero-stats li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.95rem;
+    color: #F5E9FF;
+}
+
+.hero-stats strong {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 800;
+    color: #FDE68A;
+    line-height: 1.1;
+}
+
+.note {
+    margin-top: 1rem;
+    padding-left: 1rem;
+    border-left: 4px solid #8B5CF6;
+    font-size: 1rem !important;
+}
+
+/* ---------- Prints do app ---------- */
+.screens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.screens figure {
+    margin: 0;
+    text-align: center;
+}
+
+.screens img {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 22px;
+    border: 6px solid #1F1A24;
+    box-shadow: 0 10px 30px rgba(43, 18, 76, 0.25);
+}
+
+.screens figcaption {
+    margin-top: 0.8rem;
+    font-size: 0.95rem;
+    color: #4A4250;
+}
+
+/* ---------- Resultados ---------- */
+.sub {
+    margin: 2.5rem auto 1rem;
+    font-size: 1.25rem;
+    color: #3C343D;
+}
+
+.results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.result {
+    background: #F6F3F8;
+    border-radius: 14px;
+    padding: 1.4rem;
+}
+
+.result-label {
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+}
+
+.bar-row {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr 3.2rem;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.92rem;
+}
+
+.bar-row b {
+    text-align: right;
+}
+
+.bar {
+    height: 14px;
+    background: #E5E0EA;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.fill-conv {
+    background: #9A8FA3;
+}
+
+.fill-acc {
+    background: #7C3AED;
+}
+
+.result-delta {
+    margin-top: 0.6rem;
+    font-weight: 800;
+    color: #6B21A8;
+}
+
+blockquote {
+    margin: 2rem auto 0;
+    padding: 1.5rem 1.75rem;
+    background: #2B124C;
+    color: white;
+    border-radius: 16px;
+    font-size: 1.05rem;
+}
+
+blockquote cite {
+    display: block;
+    margin-top: 0.8rem;
+    font-style: normal;
+    font-weight: 600;
+    color: #FDE68A;
+}
+
+.learn-list {
+    margin-top: 1rem;
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    font-size: 1.05rem;
+    color: #3F3846;
+}

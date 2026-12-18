@@ -20,6 +20,11 @@
         <p class="eyebrow" data-i18n="uxa-eyebrow">Trabalho de Conclusão de Curso · 2025</p>
         <h1>UXAcessível</h1>
         <p class="hero-subtitle" data-i18n="uxa-hero">Um app mobile pensado para quem usa o celular com Switch Access ou Voice Control.</p>
+        <ul class="hero-stats">
+            <li><strong>−45%</strong> <span data-i18n="uxa-stat-time">no tempo das tarefas</span></li>
+            <li><strong>−94%</strong> <span data-i18n="uxa-stat-errors">nos erros de toque</span></li>
+            <li><strong>5/5</strong> <span data-i18n="uxa-stat-sat">de satisfação</span></li>
+        </ul>
         <ul class="chips" aria-label="Tecnologias">
             <li>Flutter</li>
             <li>Dart</li>
@@ -32,9 +37,29 @@
         <section>
             <h2 data-i18n="uxa-problem-title">O problema</h2>
             <p data-i18n="uxa-problem-text">Pessoas com deficiência motora severa costumam usar o celular por meio de dispositivos assistivos, como um botão de varredura ou comandos de voz. A maioria dos apps não foi pensada para isso: os botões são pequenos, o foco some e cada toque errado custa tempo e paciência.</p>
+            <p class="note" data-i18n="uxa-problem-note">E o tema ainda é pouco estudado: menos de 5% das pesquisas sobre acessibilidade em apps nativos tratam de deficiência motora (Acosta-Vargas et al., 2021).</p>
         </section>
 
         <section class="alt">
+            <h2 data-i18n="uxa-screens-title">Convencional × Acessível</h2>
+            <p data-i18n="uxa-screens-text">A mesma tarefa nas duas versões: marcar três itens de uma lista. Na versão acessível, a linha inteira vira área de toque, o foco aparece em amarelo e os botões têm no mínimo 72dp.</p>
+            <div class="screens">
+                <figure>
+                    <img src="img/tela-inicial.webp" width="720" height="1600" loading="lazy" alt="Tela inicial do UXAcessível com botões para iniciar o teste nas interfaces convencional e acessível e configurações de tamanho do texto, alto contraste, leitura em voz, som, vibração e modo varredura." data-i18n-alt="uxa-img1-alt">
+                    <figcaption data-i18n="uxa-img1-cap">Tela inicial e configurações de acessibilidade</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/interface-convencional.webp" width="720" height="1600" loading="lazy" alt="Interface convencional: lista com três tarefas e caixas de seleção pequenas, sem destaque de foco." data-i18n-alt="uxa-img2-alt">
+                    <figcaption data-i18n="uxa-img2-cap">Convencional: caixinhas pequenas, sem foco visível</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/interface-acessivel.webp" width="720" height="1600" loading="lazy" alt="Interface acessível: as mesmas três tarefas em botões grandes e arredondados, com a primeira destacada por um contorno amarelo." data-i18n-alt="uxa-img3-alt">
+                    <figcaption data-i18n="uxa-img3-cap">Acessível: linha inteira clicável e foco amarelo</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section>
             <h2 data-i18n="uxa-solution-title">O que eu construí</h2>
             <p data-i18n="uxa-solution-text">Um app experimental com dois modos, o convencional e o acessível, para comparar na prática o impacto das adaptações.</p>
             <ul class="feature-grid">
@@ -48,7 +73,7 @@
                 </li>
                 <li>
                     <h3 data-i18n="uxa-f3-title">Varredura automática</h3>
-                    <p data-i18n="uxa-f3-text">Modo de varredura com botão de pausa, compatível com Switch Access e Voice Control.</p>
+                    <p data-i18n="uxa-f3-text">Navegação item a item, com intervalo ajustável e botão de pausa, como no Switch Access.</p>
                 </li>
                 <li>
                     <h3 data-i18n="uxa-f4-title">Voz e vibração</h3>
@@ -56,7 +81,7 @@
                 </li>
                 <li>
                     <h3 data-i18n="uxa-f5-title">Alto contraste</h3>
-                    <p data-i18n="uxa-f5-text">Contraste de 7:1 e tamanho de texto ajustável.</p>
+                    <p data-i18n="uxa-f5-text">Contraste de 7:1 e texto ajustável de 80% a 200%.</p>
                 </li>
                 <li>
                     <h3 data-i18n="uxa-f6-title">Métricas de uso</h3>
@@ -65,7 +90,7 @@
             </ul>
         </section>
 
-        <section>
+        <section class="alt">
             <h2 data-i18n="uxa-wcag-title">Diretrizes WCAG 2.1 aplicadas</h2>
             <div class="table-wrapper">
                 <table>
@@ -79,18 +104,51 @@
                     <tbody>
                         <tr><td>2.1.1 Keyboard</td><td>A</td><td data-i18n="uxa-w1">Navegação por foco e varredura automática</td></tr>
                         <tr><td>2.2.2 Pause, Stop, Hide</td><td>A</td><td data-i18n="uxa-w2">Botão de pausa da varredura</td></tr>
+                        <tr><td>2.5.1 Pointer Gestures</td><td>A</td><td data-i18n="uxa-w7">Só toques simples: nada de arrastar, pinçar ou usar vários dedos</td></tr>
                         <tr><td>2.5.3 Label in Name</td><td>A</td><td data-i18n="uxa-w3">Rótulos semânticos para leitores de tela e comandos de voz</td></tr>
                         <tr><td>1.4.3 Contrast</td><td>AA</td><td data-i18n="uxa-w4">Alto contraste (7:1)</td></tr>
+                        <tr><td>1.4.4 Resize Text</td><td>AA</td><td data-i18n="uxa-w8">Texto ajustável de 80% a 200%</td></tr>
                         <tr><td>2.4.7 Focus Visible</td><td>AA</td><td data-i18n="uxa-w5">Foco com borda amarela e realce</td></tr>
                         <tr><td>2.5.5 Target Size</td><td>AAA</td><td data-i18n="uxa-w6">Botões com 72dp ou mais</td></tr>
+                        <tr><td>3.3.3 Error Suggestion</td><td>AA</td><td data-i18n="uxa-w9">Confirmações e mensagens de erro em áudio e na tela</td></tr>
                     </tbody>
                 </table>
             </div>
         </section>
 
-        <section class="alt">
+        <section>
             <h2 data-i18n="uxa-method-title">Como eu testei</h2>
-            <p data-i18n="uxa-method-text">Fiz um estudo de caso com um participante com tetraplegia, usando um celular Android 13 com Switch Access ativado. Comparei os dois modos do app medindo eficiência (tempo da tarefa), eficácia (erros de toque) e satisfação (escala Likert de 1 a 5).</p>
+            <p data-i18n="uxa-method-text">Fiz um estudo de caso com Neto Trindade, que tem tetraplegia. Ele usou o QuadStick, um controle adaptado operado com sopro, sucção e movimentos da cabeça, ligado a um computador com um emulador Android. Foram 10 rodadas em cada versão, e o próprio app registrou o tempo, os erros de toque e a satisfação no fim de cada rodada.</p>
+
+            <h3 class="sub" data-i18n="uxa-results-title">Resultados (média das 10 rodadas)</h3>
+            <div class="results">
+                <div class="result">
+                    <p class="result-label" data-i18n="uxa-r-time">Tempo para concluir a tarefa</p>
+                    <div class="bar-row"><span data-i18n="uxa-conv">Convencional</span><div class="bar"><div class="fill fill-conv" style="width:100%"></div></div><b>6,6 s</b></div>
+                    <div class="bar-row"><span data-i18n="uxa-acc">Acessível</span><div class="bar"><div class="fill fill-acc" style="width:55%"></div></div><b>3,6 s</b></div>
+                    <p class="result-delta" data-i18n="uxa-r-time-delta">45% mais rápido</p>
+                </div>
+                <div class="result">
+                    <p class="result-label" data-i18n="uxa-r-errors">Erros de toque por rodada</p>
+                    <div class="bar-row"><span data-i18n="uxa-conv">Convencional</span><div class="bar"><div class="fill fill-conv" style="width:100%"></div></div><b>5,2</b></div>
+                    <div class="bar-row"><span data-i18n="uxa-acc">Acessível</span><div class="bar"><div class="fill fill-acc" style="width:6%"></div></div><b>0,3</b></div>
+                    <p class="result-delta" data-i18n="uxa-r-errors-delta">94% menos erros</p>
+                </div>
+            </div>
+
+            <blockquote>
+                <p data-i18n="uxa-quote">“O que mais me surpreendeu foi o fato de que o formulário comum exige que você clique exatamente no quadrado em que a marca de Ok é colocada; o fato de poder clicar na linha inteira no formulário acessível é um ganho de qualidade de vida excepcional.”</p>
+                <cite>Neto Trindade, <span data-i18n="uxa-quote-role">participante do teste</span></cite>
+            </blockquote>
+        </section>
+
+        <section class="alt">
+            <h2 data-i18n="uxa-learn-title">O que eu aprendi</h2>
+            <ul class="learn-list">
+                <li data-i18n="uxa-learn1">Mudanças pequenas fazem muita diferença: deixar a linha inteira clicável foi o que o participante mais notou.</li>
+                <li data-i18n="uxa-learn2">Seguir a norma é o ponto de partida, não o fim. O participante sugeriu um intervalo de varredura maior, porque com o QuadStick o ritmo depende da respiração. Isso mostrou como é importante deixar esse tempo ajustável para cada pessoa.</li>
+                <li data-i18n="uxa-learn3">Um único participante não permite generalizar. Os próximos passos são testar com mais pessoas, outros tipos de deficiência e outros dispositivos assistivos.</li>
+            </ul>
         </section>
 
         <section class="cta">
