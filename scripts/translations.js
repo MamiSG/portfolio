@@ -1,6 +1,6 @@
 const translations = {
     pt: {
-        "back-button": "← Voltar",
+        "back-button": "Voltar",
         "intro-title": "UI/UX e Desenvolvimento com foco em Acessibilidade",
         "intro-text": "Engenheira de Software (Unicesumar, 2025) com 4 anos de experiência em suporte de TI. Crio interfaces que funcionam para todo mundo, inclusive para quem usa tecnologias assistivas.",
         "intro-about": "Sobre mim",
@@ -122,7 +122,7 @@ const translations = {
         "home-uxa": "UXA",
     },
     en: {
-        "back-button": "← Back",
+        "back-button": "Back",
         "intro-title": "UI/UX and Development focused on Accessibility",
         "intro-text": "Software Engineer (Unicesumar, 2025) with 4 years of IT support experience. I build interfaces that work for everyone, including people who use assistive technologies.",
         "intro-about": "About me",
