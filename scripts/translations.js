@@ -56,7 +56,7 @@ const translations = {
 
         // UXAcessível page
         "skip-link": "Pular para o conteúdo",
-        "uxa-eyebrow": "Trabalho de Conclusão de Curso · 2025",
+        "uxa-eyebrow": "Trabalho de Conclusão de Curso",
         "uxa-hero": "Um app mobile pensado para quem usa o celular com Switch Access ou Voice Control.",
         "uxa-problem-title": "O problema",
         "uxa-problem-text": "Pessoas com deficiência motora severa costumam usar o celular por meio de dispositivos assistivos, como um botão de varredura ou comandos de voz. A maioria dos apps não foi pensada para isso: os botões são pequenos, o foco some e cada toque errado custa tempo e paciência.",
@@ -178,7 +178,7 @@ const translations = {
 
         // UXAcessível page
         "skip-link": "Skip to content",
-        "uxa-eyebrow": "Undergraduate thesis · 2025",
+        "uxa-eyebrow": "Undergraduate thesis",
         "uxa-hero": "A mobile app designed for people who use their phone with Switch Access or Voice Control.",
         "uxa-problem-title": "The problem",
         "uxa-problem-text": "People with severe motor disabilities often use their phones through assistive devices, such as a scanning switch or voice commands. Most apps weren't designed for that: buttons are tiny, focus disappears and every wrong tap costs time and patience.",
