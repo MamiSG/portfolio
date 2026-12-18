@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #2A2230;
+    background: #fff;
+    line-height: 1.6;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+body.loaded {
+    opacity: 1;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #FACC15;
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -4rem;
+    background: #FACC15;
+    color: #000;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    z-index: 2000;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+.back-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 1.3rem;
+    color: white;
+    text-decoration: none;
+    z-index: 1000;
+}
+
+.back-button:hover {
+    opacity: 0.7;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 6rem 1.5rem 4rem;
+    color: white;
+    background: linear-gradient(160deg, rgba(43, 18, 76, 0.85), rgba(120, 30, 120, 0.8)),
+                url("../paginas/assets/gradient-purple.jpg") center / cover;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.15rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #FDE68A;
+    margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+    font-size: clamp(2.8rem, 8vw, 5.5rem);
+    font-weight: 800;
+    line-height: 1.05;
+}
+
+.hero-subtitle {
+    font-size: clamp(1.05rem, 2.2vw, 1.4rem);
+    max-width: 640px;
+    margin: 1.25rem auto 2rem;
+}
+
+.chips {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+}
+
+.chips li {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 999px;
+    padding: 0.35rem 1rem;
+    font-size: 0.9rem;
+}
+
+/* ---------- Seções ---------- */
+section {
+    padding: 4.5rem 1.5rem;
+}
+
+section > * {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+section.alt {
+    background: #F6F3F8;
+}
+
+section h2 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    margin-bottom: 1rem;
+    color: #3C343D;
+}
+
+section > p {
+    font-size: 1.1rem;
+    color: #3F3846;
+}
+
+.feature-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+
+.feature-grid li {
+    background: white;
+    border-radius: 14px;
+    padding: 1.4rem;
+    border-left: 5px solid #8B5CF6;
+    box-shadow: 0 4px 16px rgba(60, 52, 61, 0.08);
+}
+
+.feature-grid h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.4rem;
+}
+
+.feature-grid p {
+    color: #4A4250;
+}
+
+/* ---------- Tabela ---------- */
+.table-wrapper {
+    overflow-x: auto;
+    margin-top: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1rem;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid #E5E0EA;
+}
+
+thead th {
+    background: #3C343D;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background: #FAF8FC;
+}
+
+td:nth-child(2) {
+    font-weight: 600;
+    color: #6B21A8;
+}
+
+/* ---------- CTA ---------- */
+.cta {
+    text-align: center;
+    background: linear-gradient(135deg, #2B124C, #6B21A8);
+}
+
+.cta h2 {
+    color: white;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 14px 40px;
+    border-radius: 999px;
+    background: white;
+    color: #2B124C;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.2s ease-in-out;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .back-button {
+        top: 14px;
+        left: 14px;
+        font-size: 1.05rem;
+    }
+
+    section {
+        padding: 3rem 1.25rem;
+    }
+
+    th,
+    td {
+        padding: 0.65rem 0.6rem;
+        font-size: 0.92rem;
+    }
+}

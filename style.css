@@ -103,3 +103,12 @@ h1 {
     letter-spacing: 0.1rem;
   }
 }
+h1.long-title {
+  font-size: clamp(1.7rem, 3.6vw, 3.4rem);
+  letter-spacing: 0.1rem;
+}
+
+.link:focus-visible {
+  outline: 3px solid #FACC15;
+  outline-offset: 6px;
+}

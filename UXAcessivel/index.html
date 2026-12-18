@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UXAcessível – Liz Brito</title>
+    <meta name="description" content="UXAcessível: app em Flutter para pessoas com deficiência motora, seguindo a WCAG 2.1. TCC de Liz Brito em Engenharia de Software.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../scripts/language-switcher.css">
+    <script src="../scripts/translations.js"></script>
+</head>
+<body>
+    <a href="#conteudo" class="skip-link" data-i18n="skip-link">Pular para o conteúdo</a>
+    <a href="../index.html" class="back-button" data-i18n="back-button">← Voltar</a>
+
+    <header class="hero">
+        <p class="eyebrow" data-i18n="uxa-eyebrow">Trabalho de Conclusão de Curso · 2025</p>
+        <h1>UXAcessível</h1>
+        <p class="hero-subtitle" data-i18n="uxa-hero">Um app mobile pensado para quem usa o celular com Switch Access ou Voice Control.</p>
+        <ul class="chips" aria-label="Tecnologias">
+            <li>Flutter</li>
+            <li>Dart</li>
+            <li>WCAG 2.1 AA/AAA</li>
+            <li>Text-to-Speech</li>
+        </ul>
+    </header>
+
+    <main id="conteudo">
+        <section>
+            <h2 data-i18n="uxa-problem-title">O problema</h2>
+            <p data-i18n="uxa-problem-text">Pessoas com deficiência motora severa costumam usar o celular por meio de dispositivos assistivos, como um botão de varredura ou comandos de voz. A maioria dos apps não foi pensada para isso: os botões são pequenos, o foco some e cada toque errado custa tempo e paciência.</p>
+        </section>
+
+        <section class="alt">
+            <h2 data-i18n="uxa-solution-title">O que eu construí</h2>
+            <p data-i18n="uxa-solution-text">Um app experimental com dois modos, o convencional e o acessível, para comparar na prática o impacto das adaptações.</p>
+            <ul class="feature-grid">
+                <li>
+                    <h3 data-i18n="uxa-f1-title">Alvos grandes</h3>
+                    <p data-i18n="uxa-f1-text">Botões com no mínimo 72dp, acima do recomendado pela WCAG.</p>
+                </li>
+                <li>
+                    <h3 data-i18n="uxa-f2-title">Foco sempre visível</h3>
+                    <p data-i18n="uxa-f2-text">Contorno amarelo e realce em quem está selecionado.</p>
+                </li>
+                <li>
+                    <h3 data-i18n="uxa-f3-title">Varredura automática</h3>
+                    <p data-i18n="uxa-f3-text">Modo de varredura com botão de pausa, compatível com Switch Access e Voice Control.</p>
+                </li>
+                <li>
+                    <h3 data-i18n="uxa-f4-title">Voz e vibração</h3>
+                    <p data-i18n="uxa-f4-text">Leitura em voz alta (TTS) e feedback tátil a cada ação.</p>
+                </li>
+                <li>
+                    <h3 data-i18n="uxa-f5-title">Alto contraste</h3>
+                    <p data-i18n="uxa-f5-text">Contraste de 7:1 e tamanho de texto ajustável.</p>
+                </li>
+                <li>
+                    <h3 data-i18n="uxa-f6-title">Métricas de uso</h3>
+                    <p data-i18n="uxa-f6-text">Registra tempo, erros de toque e satisfação, e exporta em JSON e CSV.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2 data-i18n="uxa-wcag-title">Diretrizes WCAG 2.1 aplicadas</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col" data-i18n="uxa-th-guideline">Diretriz</th>
+                            <th scope="col" data-i18n="uxa-th-level">Nível</th>
+                            <th scope="col" data-i18n="uxa-th-how">Como foi aplicada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>2.1.1 Keyboard</td><td>A</td><td data-i18n="uxa-w1">Navegação por foco e varredura automática</td></tr>
+                        <tr><td>2.2.2 Pause, Stop, Hide</td><td>A</td><td data-i18n="uxa-w2">Botão de pausa da varredura</td></tr>
+                        <tr><td>2.5.3 Label in Name</td><td>A</td><td data-i18n="uxa-w3">Rótulos semânticos para leitores de tela e comandos de voz</td></tr>
+                        <tr><td>1.4.3 Contrast</td><td>AA</td><td data-i18n="uxa-w4">Alto contraste (7:1)</td></tr>
+                        <tr><td>2.4.7 Focus Visible</td><td>AA</td><td data-i18n="uxa-w5">Foco com borda amarela e realce</td></tr>
+                        <tr><td>2.5.5 Target Size</td><td>AAA</td><td data-i18n="uxa-w6">Botões com 72dp ou mais</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="alt">
+            <h2 data-i18n="uxa-method-title">Como eu testei</h2>
+            <p data-i18n="uxa-method-text">Fiz um estudo de caso com um participante com tetraplegia, usando um celular Android 13 com Switch Access ativado. Comparei os dois modos do app medindo eficiência (tempo da tarefa), eficácia (erros de toque) e satisfação (escala Likert de 1 a 5).</p>
+        </section>
+
+        <section class="cta">
+            <h2 data-i18n="uxa-cta-title">Quer ver o código?</h2>
+            <a href="https://github.com/MamiSG/UXAcessivel" class="cta-button" target="_blank" rel="noopener" data-i18n="uxa-cta-button">Repositório no GitHub</a>
+        </section>
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => document.body.classList.add("loaded"));
+    </script>
+</body>
+</html>

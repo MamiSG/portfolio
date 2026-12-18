@@ -508,3 +508,166 @@ section > p {
         font-size: 1rem;
     }
 }
+/* Texto lido apenas por leitores de tela */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Foco visível para navegação por teclado */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #FACC15;
+    outline-offset: 3px;
+}
+
+/* ---------- Habilidades ---------- */
+.skills-grid,
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.skill-card,
+.project-card {
+    background: #fff;
+    border: 1px solid #E5E0EA;
+    border-radius: 16px;
+    padding: 1.75rem;
+    box-shadow: 0 4px 18px rgba(60, 52, 61, 0.08);
+}
+
+.skill-card h3,
+.project-card h3 {
+    color: #3C343D;
+    font-size: 1.2rem;
+    margin-bottom: 0.9rem;
+}
+
+.skill-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    color: #444;
+}
+
+.skill-card li::before {
+    content: "✦ ";
+    color: #8B5CF6;
+}
+
+/* ---------- Experiência ---------- */
+.experience {
+    background: #F6F3F8;
+}
+
+.timeline {
+    list-style: none;
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: left;
+    border-left: 3px solid #8B5CF6;
+    padding-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+}
+
+.timeline li {
+    display: flex;
+    flex-direction: column;
+    color: #444;
+    position: relative;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.5rem - 8px);
+    top: 0.35rem;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #D946EF;
+}
+
+.timeline-date {
+    font-size: 0.85rem;
+    color: #6B4FA8;
+    font-weight: 600;
+}
+
+.timeline strong {
+    color: #222;
+    font-size: 1.1rem;
+}
+
+/* ---------- Projetos ---------- */
+.projects-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.project-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+.project-card > p {
+    color: #444;
+    line-height: 1.6;
+}
+
+.project-tag {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+    color: #6B4FA8 !important;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: auto;
+    padding-top: 0.5rem;
+}
+
+.project-links .project-button {
+    margin-top: 0;
+    padding: 10px 28px;
+}
+
+.project-link {
+    color: #6B4FA8;
+    font-weight: 600;
+}
+
+.github-button {
+    color: white;
+    font-size: 1.6rem;
+    text-decoration: none;
+}
+
+.social-media-button.github-button:hover {
+    background: #24292F;
+}
