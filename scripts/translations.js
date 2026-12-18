@@ -37,8 +37,8 @@ const translations = {
         "projects-title": "Projetos",
         "uxa-tag": "TCC · Flutter · Acessibilidade",
         "uxa-summary": "App mobile para pessoas com deficiência motora que usam Switch Access ou Voice Control. Compara uma interface convencional com uma adaptada às diretrizes WCAG 2.1 e mede tempo, erros de toque e satisfação.",
-        "qab-tag": "Projeto em equipe · UI/UX · Figma",
-        "qab-summary": "App para encontrar bares, eventos e promoções perto de você. Projeto em equipe na Unicesumar, com pesquisa de mercado, Matriz CSD, um bot no WhatsApp como MVP e protótipo no Figma.",
+        "qab-tag": "Projeto em equipe · Identidade visual · Figma",
+        "qab-summary": "App para encontrar bares, eventos e promoções perto de você. Projeto em equipe na Unicesumar, em que fiquei responsável pelos wireframes e pela identidade visual, do sistema de design ao protótipo no Figma.",
         "see-case": "Ver o projeto",
 
         // QAB project page
@@ -183,6 +183,11 @@ const translations = {
         "qab-prob4": "Bares e eventos com pouca divulgação",
         "qab-s6-title": "Design e protótipo",
         "qab-s6-text": "Wireframes, tipografia, temas e ícones no sistema de design, e as telas do app no Figma.",
+        "qab-role-eyebrow": "Meu papel na equipe",
+        "qab-role-title": "Wireframes e identidade visual",
+        "qab-role-text": "Fui responsável pelos wireframes e pela identidade visual do app: cores, tipografia, temas e ícones do sistema de design, e as telas do protótipo no Figma. Na primeira versão do projeto, também programei o front-end em React e a API em Flask.",
+        "qab-role-tag3": "Identidade visual",
+        "qab-role-tag4": "Sistema de design",
         "home-uxa": "UXA",
     },
     en: {
@@ -223,8 +228,8 @@ const translations = {
         "projects-title": "Projects",
         "uxa-tag": "Thesis · Flutter · Accessibility",
         "uxa-summary": "Mobile app for people with motor disabilities who use Switch Access or Voice Control. It compares a standard interface with one adapted to WCAG 2.1 and measures task time, touch errors and satisfaction.",
-        "qab-tag": "Team project · UI/UX · Figma",
-        "qab-summary": "App to find bars, events and deals near you. A team project at Unicesumar with market research, a CSD Matrix, a WhatsApp bot as the MVP and a Figma prototype.",
+        "qab-tag": "Team project · Visual identity · Figma",
+        "qab-summary": "App to find bars, events and deals near you. A team project at Unicesumar where I was responsible for the wireframes and visual identity, from the design system to the Figma prototype.",
         "see-case": "See the project",
 
         // QAB project page
@@ -369,6 +374,11 @@ const translations = {
         "qab-prob4": "Bars and events with little visibility",
         "qab-s6-title": "Design and prototype",
         "qab-s6-text": "Wireframes, typography, themes and icons in the design system, and the app screens in Figma.",
+        "qab-role-eyebrow": "My role on the team",
+        "qab-role-title": "Wireframes and visual identity",
+        "qab-role-text": "I was responsible for the wireframes and the app's visual identity: colors, typography, themes and icons in the design system, and the prototype screens in Figma. In the first version of the project, I also coded the React front end and the Flask API.",
+        "qab-role-tag3": "Visual identity",
+        "qab-role-tag4": "Design system",
         "home-uxa": "UXA",
     }
 };
