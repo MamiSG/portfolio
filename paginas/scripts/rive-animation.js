@@ -1,43 +1,34 @@
 document.addEventListener("DOMContentLoaded", () => {
     const canvas = document.getElementById("riveBox");
-    const ctx = canvas.getContext("2d");
-
-    function resizeCanvas() {
-        const parent = canvas.parentElement;
-        const scaleFactor = window.devicePixelRatio || 1;
-        const width = parent.clientWidth;
-        const height = parent.clientHeight;
-
-        canvas.width = width * scaleFactor;
-        canvas.height = height * scaleFactor;
-        ctx.setTransform(1, 0, 0, 1, 0, 0);
-        ctx.scale(scaleFactor, scaleFactor);
-    }
-
-    resizeCanvas();
-    window.addEventListener("resize", resizeCanvas);
+    const stage = canvas.closest(".box-stage");
+    let trigger = null;
 
     const riveInstance = new rive.Rive({
-        src: "./assets/untitled.riv", 
+        src: "./assets/untitled.riv",
         canvas: canvas,
         autoplay: true,
         stateMachines: "State Machine 1",
         onLoad: () => {
-            console.log("Animação carregada!");
-
+            // Ajusta a resolução do desenho ao tamanho real do canvas na tela
+            riveInstance.resizeDrawingSurfaceToCanvas();
             const inputs = riveInstance.stateMachineInputs("State Machine 1");
-            console.log("Inputs do State Machine:", inputs);
+            trigger = inputs.find(input => input.name === "Trigger 1") || null;
+        }
+    });
 
-            const trigger = inputs.find(input => input.name === "Trigger 1");
+    window.addEventListener("resize", () => riveInstance.resizeDrawingSurfaceToCanvas());
 
-            if (trigger) {
-                canvas.addEventListener("click", () => {
-                    console.log("Caixa clicada! Disparando Trigger 1.");
-                    trigger.fire();
-                });
-            } else {
-                console.error("Trigger 1 não encontrado. Verifique o nome no Rive.");
-            }
+    function openBox() {
+        if (trigger) trigger.fire();
+        stage.classList.add("opened");
+    }
+
+    canvas.addEventListener("click", openBox);
+    // Acessível pelo teclado: Enter ou Espaço também abrem a caixinha
+    canvas.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openBox();
         }
     });
 });

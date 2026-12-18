@@ -105,6 +105,7 @@ a {
     align-items: center;
     justify-content: space-between; 
     padding: 0 5%; 
+    gap: 2rem;
     height: 100vh;
 }
 
@@ -123,13 +124,78 @@ a {
     text-align: right;
 }
 
+/* A caixinha fica numa coluna própria, no meio, por baixo dos textos */
+.text-left, .text-right {
+    position: relative;
+    z-index: 2;
+    width: auto;
+    flex: none;
+}
+
+.box-stage {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 #riveBox {
-    position: absolute;
-    left: 50%;
-    transform: translate(-50%, 10%); 
-    width: 90%; 
-    height: auto;
     display: block;
+    width: 100%;
+    max-width: 760px;
+    height: min(80vh, 700px);
+    cursor: pointer;
+    border-radius: 24px;
+}
+
+#riveBox:focus-visible {
+    outline: 3px solid #FACC15;
+    outline-offset: 4px;
+}
+
+/* Setinha de lápis avisando para abrir */
+.box-hint {
+    position: absolute;
+    top: calc(50% - 21vh);
+    left: calc(50% - 30vh);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    font-family: "Scratchy", "Comic Sans MS", cursive;
+    font-size: clamp(1.6rem, 2.4vw, 2.3rem);
+    color: #3C343D;
+    transform: rotate(-6deg);
+    pointer-events: none;
+    transition: opacity 0.4s ease-in-out;
+    animation: hint-wiggle 2.4s ease-in-out infinite;
+}
+
+.box-hint-arrow {
+    width: clamp(70px, 7vw, 110px);
+    margin-left: 2.5rem;
+    fill: none;
+    stroke: #3C343D;
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.box-stage.opened .box-hint {
+    opacity: 0;
+}
+
+@keyframes hint-wiggle {
+    0%, 100% { transform: rotate(-6deg) translateY(0); }
+    50% { transform: rotate(-4deg) translateY(-6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .box-hint {
+        animation: none;
+    }
 }
 
 .parallax-image-03 {
@@ -429,12 +495,20 @@ section > p {
         text-align: center;
     }
 
+    .box-stage {
+        width: 100%;
+        flex: none;
+        padding-bottom: 0;
+    }
+
     #riveBox {
-        position: relative;
-        left: auto;
-        transform: none;
         width: min(92vw, 420px);
-        height: 260px;
+        height: min(92vw, 420px);
+    }
+
+    .box-hint {
+        top: calc(50% - min(34vw, 150px));
+        left: calc(50% - min(40vw, 170px));
     }
 
     .parallax-image-03 {
@@ -670,4 +744,32 @@ button:focus-visible {
 
 .social-media-button.github-button:hover {
     background: #24292F;
+}
+
+/* ---------- Emotes ---------- */
+.emote {
+    display: block;
+    margin: 0 auto 0.75rem;
+    transition: transform 0.25s ease-in-out;
+}
+
+.emote-card {
+    margin: 0 0 0.75rem;
+}
+
+.skill-card:hover .emote,
+section:hover > .emote {
+    transform: rotate(-8deg) scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .emote {
+        transition: none;
+    }
+}
+
+/* Emotes com fundo próprio viram um selo redondo */
+.emote-round {
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px #D946EF;
 }

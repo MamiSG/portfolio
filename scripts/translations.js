@@ -18,6 +18,8 @@ const translations = {
         "profile-photo-alt": "Minha Foto",
         
         "outside-box": "Saindo da caixinha",
+        "box-hint": "clique pra abrir!",
+        "box-aria": "Abrir a caixinha e ver minhas ferramentas",
         "skills-title": "O que eu sei fazer",
         "skills-design": "UI/UX e Acessibilidade",
         "skill-wcag": "Acessibilidade (WCAG 2.1)",
@@ -107,6 +109,8 @@ const translations = {
         "profile-photo-alt": "My Photo",
         
         "outside-box": "Thinking outside the box",
+        "box-hint": "click to open!",
+        "box-aria": "Open the box and see my tools",
         "skills-title": "What I do",
         "skills-design": "UI/UX and Accessibility",
         "skill-wcag": "Accessibility (WCAG 2.1)",
@@ -228,6 +232,13 @@ class LanguageSwitcher {
             const key = element.dataset.i18nAlt;
             if (translations[this.currentLanguage][key]) {
                 element.alt = translations[this.currentLanguage][key];
+            }
+        });
+
+        document.querySelectorAll('[data-i18n-aria]').forEach(element => {
+            const key = element.dataset.i18nAria;
+            if (translations[this.currentLanguage][key]) {
+                element.setAttribute('aria-label', translations[this.currentLanguage][key]);
             }
         });
 
