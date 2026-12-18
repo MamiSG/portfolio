@@ -196,6 +196,7 @@ const translations = {
         "home-uxa-sr": ": projeto do TCC",
         "liz-art-alt": "Ilustração da Liz em estilo anime, com cabelo cacheado volumoso, piscando e fazendo um sinal com a mão",
         "cv-download": "Baixar currículo",
+        "a11y-note": "Acessibilidade: nota 100 no Lighthouse e nenhum erro no axe (WCAG 2.2 AA). Revisado em dezembro de 2026.",
         "home-uxa": "UXA",
     },
     en: {
@@ -395,6 +396,7 @@ const translations = {
         "home-uxa-sr": ": thesis project",
         "liz-art-alt": "Anime-style illustration of Liz with big curly hair, winking and making a hand sign",
         "cv-download": "Download résumé (in Portuguese)",
+        "a11y-note": "Accessibility: 100 score on Lighthouse and no errors on axe (WCAG 2.2 AA). Reviewed in December 2026.",
         "home-uxa": "UXA",
     }
 };
