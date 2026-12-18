@@ -112,3 +112,70 @@ h1.long-title {
   outline: 3px solid #FACC15;
   outline-offset: 6px;
 }
+
+/* ---------- Apresentação ---------- */
+.intro {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 6rem clamp(1.5rem, 8vw, 8rem) 3rem;
+  background: radial-gradient(circle at 80% 20%, #6B21A8 0%, #2B124C 45%, #160A26 100%);
+  color: white;
+}
+
+.intro-name {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.15rem;
+  text-transform: uppercase;
+  color: #F0ABFC;
+}
+
+.intro-title {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  max-width: 22ch;
+}
+
+.intro-text {
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  line-height: 1.6;
+  max-width: 48ch;
+  color: #E9D5FF;
+}
+
+.intro-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.intro-links a {
+  color: white;
+  font-weight: 600;
+}
+
+.intro-links .intro-button {
+  text-decoration: none;
+  padding: 12px 32px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #8B5CF6 0%, #D946EF 100%);
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.35);
+}
+
+.intro-hint {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #C4B5FD;
+}
+
+.intro-links a:focus-visible {
+  outline: 3px solid #FACC15;
+  outline-offset: 4px;
+}

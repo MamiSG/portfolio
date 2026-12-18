@@ -12,14 +12,14 @@ gsap.utils.toArray("section").forEach((section, i) => {
   gsap.fromTo(
     section.bg,
     {
-      backgroundPosition: () => i ? `50% ${-window.innerHeight * getRatio(section)}px` : "50% 0px"
+      backgroundPosition: () => `50% ${-window.innerHeight * getRatio(section)}px`
     }, 
     {
       backgroundPosition: () => `50% ${window.innerHeight * (1 - getRatio(section))}px`,
       ease: "none",
       scrollTrigger: {
         trigger: section,
-        start: () => i ? "top bottom" : "top top", 
+        start: "top bottom",
         end: "bottom top",
         scrub: true,
         invalidateOnRefresh: true

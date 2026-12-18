@@ -1,6 +1,10 @@
 const translations = {
     pt: {
         "back-button": "← Voltar",
+        "intro-title": "UI/UX e Desenvolvimento com foco em Acessibilidade",
+        "intro-text": "Engenheira de Software (Unicesumar, 2025) com 4 anos de experiência em suporte de TI. Crio interfaces que funcionam para todo mundo, inclusive para quem usa tecnologias assistivas.",
+        "intro-about": "Sobre mim",
+        "intro-hint": "Role para ver os projetos ↓",
         "welcome-title": "SEJA BEM-VINDO",
         "welcome-text": "Eu sou a Liz, mas todos me chamam de MAMI (Mami é uma personagem do anime Madoka Magica), sou Baiana retada e há 5 anos moro em Maringá - PR. Me formei em Engenharia de Software na UNICESUMAR em 2025, foi na Cesu que conheci a área de UI/UX design, e sempre estou muito empolgada para contar mais sobre essa paixão!!",
         "hello": "OLÁ,",
@@ -86,6 +90,10 @@ const translations = {
     },
     en: {
         "back-button": "← Back",
+        "intro-title": "UI/UX and Development focused on Accessibility",
+        "intro-text": "Software Engineer (Unicesumar, 2025) with 4 years of IT support experience. I build interfaces that work for everyone, including people who use assistive technologies.",
+        "intro-about": "About me",
+        "intro-hint": "Scroll to see my projects ↓",
         "welcome-title": "WELCOME",
         "welcome-text": "I'm Liz, but everyone calls me MAMI (Mami is a character from the anime Madoka Magica). I'm a straightforward Bahian and have been living in Maringá - PR for 5 years. I graduated in Software Engineering from UNICESUMAR in 2025. It was at Cesu that I discovered UI/UX design, and I'm always excited to share more about this passion!!",
         "hello": "HELLO,",
