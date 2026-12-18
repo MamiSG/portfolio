@@ -466,3 +466,83 @@ a:focus-visible {
         transition: none;
     }
 }
+
+/* ---------- Galeria de telas ---------- */
+.gallery-hint {
+    margin: -1.5rem 0 1.5rem;
+    color: #D9C8E8;
+    font-size: 0.95rem;
+}
+
+.gallery {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: clamp(200px, 24vw, 260px);
+    gap: 1.25rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 0.5rem 0.25rem 1.5rem;
+    scrollbar-color: var(--lima) transparent;
+}
+
+.gallery:focus-visible {
+    outline: 3px solid #FACC15;
+    outline-offset: 4px;
+    border-radius: 12px;
+}
+
+.shot {
+    margin: 0;
+    scroll-snap-align: start;
+}
+
+.shot img {
+    width: 100%;
+    border-radius: 34px;
+    box-shadow: 0 18px 40px rgba(20, 4, 40, 0.45);
+    transition: transform 0.3s ease;
+}
+
+.shot:hover img {
+    transform: translateY(-6px);
+}
+
+.shot figcaption {
+    margin-top: 0.9rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.shot-num {
+    color: var(--lima);
+    font-weight: 900;
+    margin-right: 0.25rem;
+}
+
+/* ---------- Painel do estabelecimento ---------- */
+.section-panel {
+    grid-template-columns: 1fr 1.2fr;
+}
+
+.panel-text {
+    font-size: 1.1rem;
+    color: #E4D4F2;
+    max-width: 46ch;
+}
+
+.panel-img {
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(20, 4, 40, 0.5);
+}
+
+@media (max-width: 860px) {
+    .section-panel {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .shot img {
+        transition: none;
+    }
+}
