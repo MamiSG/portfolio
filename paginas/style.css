@@ -773,3 +773,35 @@ section:hover > .emote {
     border-radius: 50%;
     box-shadow: 0 0 0 3px #D946EF;
 }
+
+/* ---------- Revisão de responsividade ---------- */
+/* Em telas médias a barrinha lateral encostava no "OLÁ," */
+@media (max-width: 1100px) {
+    .sidebar {
+        display: none;
+    }
+}
+
+@media (max-width: 1024px) and (min-width: 821px) {
+    .parallax-image-01 {
+        padding-left: 3rem;
+    }
+}
+
+/* "Saindo da / Caixinha" em uma linha: espaço só entre "indo" e "da" */
+@media (max-width: 820px) {
+    .text-left,
+    .text-right {
+        gap: 0;
+    }
+
+    .text-left h1:last-child {
+        margin-left: 0.3em;
+    }
+}
+
+@media (max-width: 480px) {
+    .text-left h1:last-child {
+        margin-left: 0;
+    }
+}

@@ -452,3 +452,24 @@ blockquote cite {
         display: none;
     }
 }
+
+/* ---------- Revisão de responsividade ---------- */
+/* No celular os 3 prints viram uma faixa que rola para o lado */
+@media (max-width: 600px) {
+    .screens {
+        grid-auto-flow: column;
+        grid-template-columns: none;
+        grid-auto-columns: 72%;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 1rem;
+    }
+
+    .screens figure {
+        scroll-snap-align: center;
+    }
+
+    .screens img {
+        max-width: 100%;
+    }
+}

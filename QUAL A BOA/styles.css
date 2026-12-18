@@ -571,5 +571,5 @@ a:focus-visible {
 
 /* Faixa: 4 cópias, a animação percorre metade (2 cópias) e emenda sem buraco */
 .marquee-track {
-    animation-duration: 22s;
+    animation-duration: 36s;
 }
