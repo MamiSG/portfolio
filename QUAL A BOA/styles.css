@@ -546,3 +546,30 @@ a:focus-visible {
         transition: none;
     }
 }
+
+/* Carrossel arrastável com o mouse */
+.gallery {
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.gallery.is-dragging {
+    cursor: grabbing;
+    scroll-snap-type: none;
+}
+
+.gallery.is-dragging .shot img {
+    transform: none;
+    transition: none;
+}
+
+.gallery img {
+    -webkit-user-drag: none;
+    pointer-events: none;
+}
+
+/* Faixa: 4 cópias, a animação percorre metade (2 cópias) e emenda sem buraco */
+.marquee-track {
+    animation-duration: 22s;
+}
